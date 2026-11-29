@@ -1,0 +1,90 @@
+{
+  "window": {
+    "start_date": "2024-07-01",
+    "end_date": "2026-11-29"
+  },
+  "slices": [
+    {
+      "id": "2025-06-30",
+      "cutoff": "2025-06-30",
+      "label": "Срез A",
+      "note": "Состояние реестра на 30.06.2025: учитываются только записи с датой последнего обновления не позже этой даты"
+    },
+    {
+      "id": "2026-11-29",
+      "cutoff": "2026-11-29",
+      "label": "Срез B",
+      "note": "Текущее состояние реестра на дату запуска радара"
+    }
+  ],
+  "phases": [
+    "PHASE1",
+    "PHASE2"
+  ],
+  "max_pages_per_slice": 25,
+  "page_size": 1000,
+  "feed_size": 5,
+  "dossier_size": 3,
+  "scoring": {
+    "weights": {
+      "clinical_maturity": 0.25,
+      "evidence_quality": 0.15,
+      "differentiation": 0.15,
+      "competition_gap": 0.15,
+      "ru_access_gap": 0.2,
+      "manufacturability": 0.1
+    },
+    "phase_points": {
+      "e1": 0.25,
+      "1": 0.35,
+      "1/2": 0.55,
+      "2": 0.7,
+      "2/3": 0.85,
+      "3": 0.95,
+      "4": 1.0,
+      "n/a": 0.2
+    }
+  },
+  "market": {
+    "population_rf": 143000000,
+    "scenario_multipliers": {
+      "low": {
+        "access_rate": 0.7,
+        "share": 0.5,
+        "price": 0.8
+      },
+      "base": {
+        "access_rate": 1.0,
+        "share": 1.0,
+        "price": 1.0
+      },
+      "high": {
+        "access_rate": 1.2,
+        "share": 1.5,
+        "price": 1.15
+      }
+    }
+  },
+  "sources": {
+    "clinicaltrials_gov": {
+      "label": "ClinicalTrials.gov",
+      "geography": "US",
+      "endpoint": "https://clinicaltrials.gov/api/v2/studies",
+      "mode": "live"
+    },
+    "jrct": {
+      "label": "jRCT (Япония)",
+      "geography": "JP",
+      "endpoint": "https://jrct.mhlw.go.jp/search",
+      "mode": "best_effort",
+      "known_limitation": "Публичного JSON API нет: результаты поиска рендерятся на стороне клиента, форма защищена CSRF-токеном. Коннектор фиксирует попытку и статус источника."
+    },
+    "cde_chictr": {
+      "label": "CDE / ChiCTR (Китай)",
+      "geography": "CN",
+      "endpoint": "https://www.chinadrugtrials.org.cn",
+      "mode": "manual_export",
+      "known_limitation": "Реестры закрыты антибот-защитой (HTTP 202/JS-челлендж). Данные принимаются из ручного экспорта data/manual/cn_export.csv."
+    }
+  }
+}

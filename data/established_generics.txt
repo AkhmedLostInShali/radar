@@ -1,0 +1,182 @@
+# Эвристический список препаратов с устоявшейся практикой и истёкшей/отсутствующей
+# патентной защитой. Такие молекулы не являются «перспективными кандидатами»
+# для разработки, лицензирования или производства.
+# Это демонстрационный фильтр: в продуктовой версии его заменяет сверка с
+# реестром ИНН, патентным статусом и данными о дженериках.
+paracetamol
+acetaminophen
+ibuprofen
+naproxen
+diclofenac
+aspirin
+melatonin
+metformin
+insulin
+glimepiride
+gliclazide
+sitagliptin
+atorvastatin
+rosuvastatin
+simvastatin
+ezetimibe
+omeprazole
+pantoprazole
+esomeprazole
+lansoprazole
+ranitidine
+famotidine
+amoxicillin
+azithromycin
+ciprofloxacin
+levofloxacin
+ceftriaxone
+vancomycin
+meropenem
+dexamethasone
+prednisone
+prednisolone
+methylprednisolone
+hydrocortisone
+tramadol
+morphine
+fentanyl
+midazolam
+propofol
+dexmedetomidine
+ketamine
+lidocaine
+bupivacaine
+heparin
+enoxaparin
+warfarin
+clopidogrel
+ticagrelor
+metoprolol
+bisoprolol
+carvedilol
+amlodipine
+nifedipine
+lisinopril
+enalapril
+losartan
+valsartan
+furosemide
+spironolactone
+hydrochlorothiazide
+digoxin
+amiodarone
+atropine
+epinephrine
+norepinephrine
+dopamine
+dobutamine
+vitamin c
+vitamin d
+vitamin e
+folic acid
+ferrous sulfate
+calcium carbonate
+magnesium sulfate
+potassium chloride
+potassium citrate
+oral potassium citrate
+sodium bicarbonate
+ondansetron
+metoclopramide
+granisetron
+lactulose
+polyethylene glycol
+bisacodyl
+senna
+mannitol
+dextrose
+glucose
+albumin
+tranexamic acid
+aminocaproic acid
+erythropoietin
+filgrastim
+pegfilgrastim
+levothyroxine
+methimazole
+propylthiouracil
+allopurinol
+colchicine
+febuxostat
+methotrexate
+hydroxychloroquine
+sulfasalazine
+mesalazine
+mesalamine
+loperamide
+rifaximin
+ursodeoxycholic acid
+silymarin
+sucralfate
+misoprostol
+oxytocin
+labetalol
+hydralazine
+methyldopa
+nitroglycerin
+isosorbide
+sildenafil
+tadalafil
+finasteride
+tamsulosin
+solifenacin
+oxybutynin
+alendronate
+zoledronic acid
+calcitriol
+tamoxifen
+letrozole
+anastrozole
+bicalutamide
+leuprolide
+goserelin
+upadacitinib
+tofacitinib
+baricitinib
+ruxolitinib
+adalimumab
+secukinumab
+dupilumab
+ustekinumab
+risankizumab
+guselkumab
+ixekizumab
+omalizumab
+mepolizumab
+benralizumab
+tocilizumab
+sarilumab
+abatacept
+canakinumab
+anakinra
+eculizumab
+ravulizumab
+ocrelizumab
+natalizumab
+fingolimod
+dimethyl fumarate
+leflunomide
+semaglutide
+tirzepatide
+dulaglutide
+liraglutide
+empagliflozin
+dapagliflozin
+apixaban
+rivaroxaban
+sacubitril
+ivabradine
+evolocumab
+alirocumab
+inclisiran
+patisiran
+nusinersen
+cannabidiol
+cbd-os
+cbd
+crofelemer

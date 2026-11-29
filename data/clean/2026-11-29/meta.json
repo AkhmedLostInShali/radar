@@ -1,0 +1,93 @@
+{
+  "slice_id": "2026-11-29",
+  "label": "Срез B",
+  "cutoff": "2026-11-29",
+  "built_at": "2026-11-29T18:55:12+00:00",
+  "window_start": "2024-07-01",
+  "window_end": "2026-11-29",
+  "sources": [
+    {
+      "source": "clinicaltrials_gov",
+      "geography": "US",
+      "status": "cache",
+      "records": 19328,
+      "fetched_at": "2026-11-29T18:39:59+00:00",
+      "note": "Прочитано из локального снимка без обращения к сети",
+      "url": "https://clinicaltrials.gov/api/v2/studies"
+    },
+    {
+      "source": "jrct",
+      "geography": "JP",
+      "status": "manual_export",
+      "records": 0,
+      "fetched_at": "2026-11-29T18:52:53+00:00",
+      "note": "Прочитан ручной экспорт: 0 записей",
+      "url": "/home/snobu/Documents/Qwen/radar/data/manual/jp_export.csv"
+    },
+    {
+      "source": "cde_chictr",
+      "geography": "CN",
+      "status": "unavailable",
+      "records": 0,
+      "fetched_at": "2026-11-29T18:52:53+00:00",
+      "note": "CDE и ChiCTR закрыты антибот-защитой (HTTP 202 / JS-челлендж). Ожидается ручной экспорт data/manual/cn_export.csv.",
+      "url": "https://www.chinadrugtrials.org.cn"
+    }
+  ],
+  "counts": {
+    "events": 16079,
+    "molecules": 9451,
+    "raw_records": 19328
+  },
+  "raw_files": [],
+  "coverage": {
+    "studies": 16079,
+    "with_us_site": 6141,
+    "with_jp_site": 477,
+    "with_cn_site": 4720,
+    "top_countries": {
+      "United States": 6141,
+      "China": 4720,
+      "Australia": 1018,
+      "Spain": 835,
+      "Canada": 805,
+      "France": 769,
+      "United Kingdom": 715,
+      "Germany": 702,
+      "South Korea": 631,
+      "Italy": 551,
+      "Japan": 477,
+      "Poland": 397
+    },
+    "by_area": {
+      "oncology": 7298,
+      "other": 3065,
+      "endocrinology": 823,
+      "immunology": 775,
+      "infectious": 641,
+      "neurology": 630,
+      "cardiology": 517,
+      "psychiatry": 384,
+      "respiratory": 348,
+      "dermatology": 269,
+      "nephrology": 243,
+      "gastroenterology": 235,
+      "musculoskeletal": 204,
+      "hematology": 182,
+      "ophthalmology": 144,
+      "rheumatology": 133,
+      "gynecology": 102,
+      "urology": 54,
+      "rare_genetic": 32
+    },
+    "by_modality": {
+      "small_molecule": 10932,
+      "biologic": 3290,
+      "cell_therapy": 898,
+      "oligonucleotide": 424,
+      "vaccine": 280,
+      "gene_therapy": 170,
+      "device": 85
+    }
+  }
+}

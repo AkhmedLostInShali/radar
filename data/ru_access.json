@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "kind": "illustrative",
+    "warning": "ДЕМОНСТРАЦИОННЫЕ ЗНАЧЕНИЯ. Это не выгрузка ГРЛС и не проверенный факт. Перед защитой заменить на реальную выгрузку ГРЛС/клинических рекомендаций с датой и ссылкой.",
+    "source": "Учебные допущения кейса «Изварино Фарма» (все значения условные)",
+    "as_of": "2026-11-01"
+  },
+  "areas": {
+    "oncology": {"registered_options": 4, "note": "Есть зарегистрированные альтернативы, часть — импорт"},
+    "cardiology": {"registered_options": 6, "note": "Широкая дженериковая доступность"},
+    "endocrinology": {"registered_options": 5, "note": "Высокая конкуренция дженериков"},
+    "immunology": {"registered_options": 3, "note": "Часть терапий доступна по ОМС ограниченно"},
+    "neurology": {"registered_options": 3, "note": "Дефицит отдельных классов"},
+    "infectious": {"registered_options": 5, "note": "Преимущественно дженерики"},
+    "respiratory": {"registered_options": 4, "note": "Базовые классы доступны"},
+    "gastroenterology": {"registered_options": 3, "note": "Биопрепараты доступны ограниченно"},
+    "nephrology": {"registered_options": 3, "note": "Дефицит в редких нозологиях"},
+    "ophthalmology": {"registered_options": 2, "note": "Ингибиторы VEGF доступны"},
+    "dermatology": {"registered_options": 3, "note": "Биологики — ограниченно"},
+    "hematology": {"registered_options": 2, "note": "Дефицит в орфанных нозологиях"},
+    "rheumatology": {"registered_options": 3, "note": "Биологики доступны по ОМС"},
+    "psychiatry": {"registered_options": 4, "note": "Дженерики доступны"},
+    "urology": {"registered_options": 3, "note": "Базовые классы доступны"},
+    "gynecology": {"registered_options": 3, "note": "Дефицит в отдельных нозологиях"},
+    "musculoskeletal": {"registered_options": 2, "note": "Ограниченный выбор"},
+    "rare_genetic": {"registered_options": 1, "note": "Практически нет доступной терапии"},
+    "other": {"registered_options": 3, "note": "Не классифицировано"}
+  }
+}

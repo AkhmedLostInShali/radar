@@ -1,0 +1,290 @@
+[
+  {
+    "kept": "mol_8a80c5dc945bb75a",
+    "dropped": "mol_0aa02d3187439ee7",
+    "dropped_canonical": "AK112",
+    "reason": "shared_code",
+    "evidence": "Ivonescimab Combined With Chemotherapy -> mol_0aa02d3187439ee7",
+    "at": "2026-11-29T18:43:16+00:00"
+  },
+  {
+    "kept": "mol_ed1ba340cf169c03",
+    "dropped": "mol_207b0608a6d4c0b8",
+    "dropped_canonical": "PEX010-Assisted Therapy",
+    "reason": "shared_code",
+    "evidence": "Psilocybin -> mol_207b0608a6d4c0b8",
+    "at": "2026-11-29T18:43:25+00:00"
+  },
+  {
+    "kept": "mol_15a8573189ed5f4b",
+    "dropped": "mol_0f53c07ddb9770d8",
+    "dropped_canonical": "MRG003 combined with Pucotenlimab",
+    "reason": "shared_code",
+    "evidence": "Becotatug Vedotin -> mol_0f53c07ddb9770d8",
+    "at": "2026-11-29T18:43:45+00:00"
+  },
+  {
+    "kept": "mol_640c4ab169c52b57",
+    "dropped": "mol_99041c71878d7606",
+    "dropped_canonical": "CD20/BCMA-directed CAR-T cells",
+    "reason": "shared_code",
+    "evidence": "Mosunetuzumab -> mol_99041c71878d7606",
+    "at": "2026-11-29T18:43:46+00:00"
+  },
+  {
+    "kept": "mol_b3b16f4e7f6e61ec",
+    "dropped": "mol_a746a3317952713d",
+    "dropped_canonical": "QL1706",
+    "reason": "shared_code",
+    "evidence": "Iparomlimab and Tuvonralimab -> mol_a746a3317952713d",
+    "at": "2026-11-29T18:43:47+00:00"
+  },
+  {
+    "kept": "mol_442e2ceab55d4b96",
+    "dropped": "mol_98ee9a2475134a54",
+    "dropped_canonical": "Adebrelimab",
+    "reason": "shared_code",
+    "evidence": "FH-006 ; SHR-1316 ; BP102 -> mol_98ee9a2475134a54",
+    "at": "2026-11-29T18:43:57+00:00"
+  },
+  {
+    "kept": "mol_d6508578b0d81965",
+    "dropped": "mol_a66914ee37e12ecc",
+    "dropped_canonical": "INCA034176",
+    "reason": "shared_code",
+    "evidence": "Axatilimab -> mol_a66914ee37e12ecc",
+    "at": "2026-11-29T18:44:08+00:00"
+  },
+  {
+    "kept": "mol_f02df35ed9bebd12",
+    "dropped": "mol_2f9f7220ea8d2c34",
+    "dropped_canonical": "LN-144",
+    "reason": "shared_code",
+    "evidence": "Lifileucel -> mol_2f9f7220ea8d2c34",
+    "at": "2026-11-29T18:44:15+00:00"
+  },
+  {
+    "kept": "mol_016c3763ca80ccd7",
+    "dropped": "mol_442e2ceab55d4b96",
+    "dropped_canonical": "Bevacizumab",
+    "reason": "shared_code",
+    "evidence": "IBI363+IBI305 -> mol_442e2ceab55d4b96",
+    "at": "2026-11-29T18:44:19+00:00"
+  },
+  {
+    "kept": "mol_2a728fb8f9a63e91",
+    "dropped": "mol_a10ba163ccb30ee7",
+    "dropped_canonical": "Survodutide formulation B2",
+    "reason": "shared_code",
+    "evidence": "Survodutide -> mol_a10ba163ccb30ee7",
+    "at": "2026-11-29T18:44:21+00:00"
+  },
+  {
+    "kept": "mol_4a3240ca4c802f50",
+    "dropped": "mol_3bf75cba473b71b7",
+    "dropped_canonical": "JNJ-78278343",
+    "reason": "shared_code",
+    "evidence": "Pasritamig -> mol_3bf75cba473b71b7",
+    "at": "2026-11-29T18:44:23+00:00"
+  },
+  {
+    "kept": "mol_3be50fb81575e7c6",
+    "dropped": "mol_80920f7af9d29cb2",
+    "dropped_canonical": "SHR-1701",
+    "reason": "shared_code",
+    "evidence": "Retlirafusp alfa -> mol_80920f7af9d29cb2",
+    "at": "2026-11-29T18:44:31+00:00"
+  },
+  {
+    "kept": "mol_e68d7c7f8967aa5f",
+    "dropped": "mol_dd04820b5c9603c6",
+    "dropped_canonical": "Furmonertinib",
+    "reason": "shared_code",
+    "evidence": "Firmonertinib -> mol_dd04820b5c9603c6",
+    "at": "2026-11-29T18:44:37+00:00"
+  },
+  {
+    "kept": "mol_c3269c3594a7449c",
+    "dropped": "mol_c5245731c8a283b5",
+    "dropped_canonical": "Sacituzumab Govitecan + Zimberelimab",
+    "reason": "shared_code",
+    "evidence": "Zimberelimab -> mol_c5245731c8a283b5",
+    "at": "2026-11-29T18:44:37+00:00"
+  },
+  {
+    "kept": "mol_980e8b5d58bc69a3",
+    "dropped": "mol_c243237c2e86d3db",
+    "dropped_canonical": "IBI362",
+    "reason": "shared_code",
+    "evidence": "Mazdutide(Dual GLP-1R/GCGR Agonist) -> mol_c243237c2e86d3db",
+    "at": "2026-11-29T18:44:41+00:00"
+  },
+  {
+    "kept": "mol_5b3cac1f97dca781",
+    "dropped": "mol_068fe64324f567f8",
+    "dropped_canonical": "BMS-986165",
+    "reason": "shared_code",
+    "evidence": "Deucravacitinib -> mol_068fe64324f567f8",
+    "at": "2026-11-29T18:44:41+00:00"
+  },
+  {
+    "kept": "mol_082969d4b0734a23",
+    "dropped": "mol_a9c198afc732aecd",
+    "dropped_canonical": "MHB088C",
+    "reason": "shared_code",
+    "evidence": "QLC5508 -> mol_a9c198afc732aecd",
+    "at": "2026-11-29T18:44:42+00:00"
+  },
+  {
+    "kept": "mol_eade4556d0d5bb45",
+    "dropped": "mol_ed40ee354c2efa87",
+    "dropped_canonical": "Asciminib single agent",
+    "reason": "shared_code",
+    "evidence": "Asciminib -> mol_ed40ee354c2efa87",
+    "at": "2026-11-29T18:44:43+00:00"
+  },
+  {
+    "kept": "mol_50c576d312b36753",
+    "dropped": "mol_77c5e4f07397e5e2",
+    "dropped_canonical": "LOU064",
+    "reason": "shared_code",
+    "evidence": "Remibrutinib -> mol_77c5e4f07397e5e2",
+    "at": "2026-11-29T18:44:45+00:00"
+  },
+  {
+    "kept": "mol_5d631c00b615bb7c",
+    "dropped": "mol_640c4ab169c52b57",
+    "dropped_canonical": "Mosunetuzumab",
+    "reason": "shared_code",
+    "evidence": "4SCAR-CD22/CD123/CD38/CD10/CD20/TSLPR -> mol_640c4ab169c52b57",
+    "at": "2026-11-29T18:44:46+00:00"
+  },
+  {
+    "kept": "mol_2a4a7f39fbbcee60",
+    "dropped": "mol_b3b16f4e7f6e61ec",
+    "dropped_canonical": "Iparomlimab and Tuvonralimab",
+    "reason": "shared_code",
+    "evidence": "Iparomlimab/Tuvonralimab -> mol_b3b16f4e7f6e61ec",
+    "at": "2026-11-29T18:44:55+00:00"
+  },
+  {
+    "kept": "mol_c78c33fae17ca2d7",
+    "dropped": "mol_eefd2cc4817f71ed",
+    "dropped_canonical": "SKB118",
+    "reason": "shared_code",
+    "evidence": "SKB264+SKB118 -> mol_eefd2cc4817f71ed",
+    "at": "2026-11-29T18:45:00+00:00"
+  },
+  {
+    "kept": "mol_7a1b2311da1f68b3",
+    "dropped": "mol_14dc339eee97d5f3",
+    "dropped_canonical": "Zongertinib, Formulation A, reference",
+    "reason": "shared_code",
+    "evidence": "zongertinib -> mol_14dc339eee97d5f3",
+    "at": "2026-11-29T18:45:01+00:00"
+  },
+  {
+    "kept": "mol_f02df35ed9bebd12",
+    "dropped": "mol_9c6c5bbabc7b3e8e",
+    "dropped_canonical": "LN-145",
+    "reason": "shared_code",
+    "evidence": "Lifileucel -> mol_9c6c5bbabc7b3e8e",
+    "at": "2026-11-29T18:45:04+00:00"
+  },
+  {
+    "kept": "mol_c4b9990e2d2f91e6",
+    "dropped": "mol_34093072318224fd",
+    "dropped_canonical": "Nab-paclitaxel",
+    "reason": "shared_code",
+    "evidence": "Nab paclitaxel -> mol_34093072318224fd",
+    "at": "2026-11-29T18:45:08+00:00"
+  },
+  {
+    "kept": "mol_36a343927a36a7ae",
+    "dropped": "mol_0a5e93f6e70104f6",
+    "dropped_canonical": "Gemcitabine",
+    "reason": "shared_code",
+    "evidence": "Gemcitabine Hydrochloride -> mol_0a5e93f6e70104f6",
+    "at": "2026-11-29T18:45:14+00:00"
+  },
+  {
+    "kept": "mol_84d570f1c2bc5d98",
+    "dropped": "mol_38641ab40b47e34a",
+    "dropped_canonical": "Ciltacabtagene Autoleucel",
+    "reason": "shared_code",
+    "evidence": "Cilta-cel -> mol_38641ab40b47e34a",
+    "at": "2026-11-29T18:45:19+00:00"
+  },
+  {
+    "kept": "mol_d5db62c3f2efe3be",
+    "dropped": "mol_17e119a603fe299e",
+    "dropped_canonical": "ZT002",
+    "reason": "shared_code",
+    "evidence": "Zovaglutide -> mol_17e119a603fe299e",
+    "at": "2026-11-29T18:45:29+00:00"
+  },
+  {
+    "kept": "mol_1854a8a46e83a505",
+    "dropped": "mol_72c453d329ff8753",
+    "dropped_canonical": "L19TNF",
+    "reason": "shared_code",
+    "evidence": "L19IL2/L19TNF -> mol_72c453d329ff8753",
+    "at": "2026-11-29T18:45:31+00:00"
+  },
+  {
+    "kept": "mol_016c3763ca80ccd7",
+    "dropped": "mol_2915754efcca2cee",
+    "dropped_canonical": "HRS-7058",
+    "reason": "shared_code",
+    "evidence": "HRS-7058 + SHR-1316 -> mol_2915754efcca2cee",
+    "at": "2026-11-29T18:45:31+00:00"
+  },
+  {
+    "kept": "mol_123ad2606e7441bb",
+    "dropped": "mol_52f4cab5347701f8",
+    "dropped_canonical": "CBD-OS",
+    "reason": "shared_code",
+    "evidence": "Cannabidiol -> mol_52f4cab5347701f8",
+    "at": "2026-11-29T18:45:32+00:00"
+  },
+  {
+    "kept": "mol_b6a7f0b29c1ac0a1",
+    "dropped": "mol_bef5c3c7feeac070",
+    "dropped_canonical": "HLX07",
+    "reason": "shared_code",
+    "evidence": "HLX43 dose 1 + HLX07 -> mol_bef5c3c7feeac070",
+    "at": "2026-11-29T18:45:37+00:00"
+  },
+  {
+    "kept": "mol_0c49461be62753b6",
+    "dropped": "mol_ed1ba340cf169c03",
+    "dropped_canonical": "Psilocybin",
+    "reason": "shared_code",
+    "evidence": "Psilocybin-assisted Psychotherapy -> mol_ed1ba340cf169c03",
+    "at": "2026-11-29T18:45:45+00:00"
+  },
+  {
+    "kept": "mol_7fa867d684f4595f",
+    "dropped": "mol_e97733a80a60e1af",
+    "dropped_canonical": "TPX-0005",
+    "reason": "shared_code",
+    "evidence": "Repotrectinib -> mol_e97733a80a60e1af",
+    "at": "2026-11-29T18:45:53+00:00"
+  },
+  {
+    "kept": "mol_da57e7ce82dab72d",
+    "dropped": "mol_8249e09aa93590c3",
+    "dropped_canonical": "Belamaf",
+    "reason": "shared_code",
+    "evidence": "Belantamab Mafodotin -> mol_8249e09aa93590c3",
+    "at": "2026-11-29T18:45:54+00:00"
+  },
+  {
+    "kept": "mol_d3edd6c13c720b29",
+    "dropped": "mol_b06c58fd4b9ef19f",
+    "dropped_canonical": "ONO-4538",
+    "reason": "shared_code",
+    "evidence": "Nivolumab -> mol_b06c58fd4b9ef19f",
+    "at": "2026-11-29T18:45:57+00:00"
+  }
+]

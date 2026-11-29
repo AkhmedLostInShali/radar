@@ -1,0 +1,505 @@
+[
+  {
+    "molecule_id": "mol_262cc09d74977c58",
+    "display_name": "TL-925",
+    "aliases": [
+      "tl-925"
+    ],
+    "therapeutic_area": "ophthalmology",
+    "modality": "small_molecule",
+    "max_phase": "2",
+    "n_events": 3,
+    "n_trials_by_country": {
+      "United States": 3
+    },
+    "sponsors": [
+      "Telios Pharma, Inc."
+    ],
+    "sponsor_classes": [
+      "INDUSTRY"
+    ],
+    "conditions": [
+      "Allergic Conjunctivitis",
+      "Allergic Conjunctivitis of Both Eyes"
+    ],
+    "first_event_date": "2024-11-13",
+    "last_event_date": "2026-11-16",
+    "statuses": {
+      "RECRUITING": 2,
+      "NOT_YET_RECRUITING": 1
+    },
+    "delta": {
+      "new_trials": 2,
+      "changed": true
+    },
+    "score": 78.8,
+    "score_breakdown": {
+      "components": {
+        "clinical_maturity": {
+          "value": 0.78,
+          "rationale": "Максимальная фаза 2, исследований: 3",
+          "evidence": [
+            "NCT06686472",
+            "NCT07220408",
+            "NCT07938632"
+          ]
+        },
+        "evidence_quality": {
+          "value": 0.7,
+          "rationale": "рандомизация, ослепление",
+          "evidence": [
+            "NCT07938632"
+          ]
+        },
+        "differentiation": {
+          "value": 0.454,
+          "rationale": "Плотность на фазе 2 в направлении: 53; биомаркеры: не указаны; модальность: small_molecule",
+          "evidence": []
+        },
+        "competition_gap": {
+          "value": 1.0,
+          "rationale": "Молекул на той же нозологии: 1",
+          "evidence": []
+        },
+        "ru_access_gap": {
+          "value": 0.7,
+          "rationale": "Зарегистрированных альтернатив: 2 (Ингибиторы VEGF доступны); источник: Учебные допущения кейса «Изварино Фарма» (все значения условные), статус: illustrative",
+          "evidence": []
+        },
+        "manufacturability": {
+          "value": 0.9,
+          "rationale": "Химический синтез, зрелая производственная база",
+          "evidence": []
+        }
+      },
+      "weights_applied": {
+        "clinical_maturity": 0.25,
+        "evidence_quality": 0.15,
+        "differentiation": 0.15,
+        "competition_gap": 0.15,
+        "ru_access_gap": 0.2,
+        "manufacturability": 0.1
+      },
+      "penalty": {
+        "factor": 1.0,
+        "reason": ""
+      },
+      "delta_boost": {
+        "points": 4.0,
+        "reason": "новых исследований: 2"
+      },
+      "formula": "score = min(100, 100 * Σ(w_i * v_i) / Σ(w_i) * penalty + boost)"
+    },
+    "data_gaps": [],
+    "events": [
+      "NCT06686472",
+      "NCT07220408",
+      "NCT07938632"
+    ]
+  },
+  {
+    "molecule_id": "mol_3bc101f82d6a7f67",
+    "display_name": "RSS0393",
+    "aliases": [
+      "rss0393"
+    ],
+    "therapeutic_area": "immunology",
+    "modality": "small_molecule",
+    "max_phase": "2",
+    "n_events": 3,
+    "n_trials_by_country": {
+      "China": 2
+    },
+    "sponsors": [
+      "Jiangsu HengRui Medicine Co., Ltd.",
+      "Reistone Biopharma Company Limited"
+    ],
+    "sponsor_classes": [
+      "INDUSTRY"
+    ],
+    "conditions": [
+      "Plaque Psoriasis in Children",
+      "Plaque Psoriasis in Adolescents",
+      "Psoriatic Subjects",
+      "Atopic Dermatitis of Adults"
+    ],
+    "first_event_date": "2025-04-09",
+    "last_event_date": "2026-04-29",
+    "statuses": {
+      "NOT_YET_RECRUITING": 2,
+      "COMPLETED": 1
+    },
+    "delta": {
+      "new_trials": 2,
+      "new_countries": [
+        "China"
+      ],
+      "changed": true
+    },
+    "score": 78.6,
+    "score_breakdown": {
+      "components": {
+        "clinical_maturity": {
+          "value": 0.78,
+          "rationale": "Максимальная фаза 2, исследований: 3",
+          "evidence": [
+            "NCT06918743",
+            "NCT07102888",
+            "NCT07158151"
+          ]
+        },
+        "evidence_quality": {
+          "value": 0.7,
+          "rationale": "рандомизация, ослепление",
+          "evidence": [
+            "NCT07158151"
+          ]
+        },
+        "differentiation": {
+          "value": 0.437,
+          "rationale": "Плотность на фазе 2 в направлении: 190; биомаркеры: не указаны; модальность: small_molecule",
+          "evidence": []
+        },
+        "competition_gap": {
+          "value": 1.0,
+          "rationale": "Молекул на той же нозологии: 1",
+          "evidence": []
+        },
+        "ru_access_gap": {
+          "value": 0.7,
+          "rationale": "Зарегистрированных альтернатив: 3 (Часть терапий доступна по ОМС ограниченно); источник: Учебные допущения кейса «Изварино Фарма» (все значения условные), статус: illustrative",
+          "evidence": []
+        },
+        "manufacturability": {
+          "value": 0.9,
+          "rationale": "Химический синтез, зрелая производственная база",
+          "evidence": []
+        }
+      },
+      "weights_applied": {
+        "clinical_maturity": 0.25,
+        "evidence_quality": 0.15,
+        "differentiation": 0.15,
+        "competition_gap": 0.15,
+        "ru_access_gap": 0.2,
+        "manufacturability": 0.1
+      },
+      "penalty": {
+        "factor": 1.0,
+        "reason": ""
+      },
+      "delta_boost": {
+        "points": 4.0,
+        "reason": "новых исследований: 2"
+      },
+      "formula": "score = min(100, 100 * Σ(w_i * v_i) / Σ(w_i) * penalty + boost)"
+    },
+    "data_gaps": [],
+    "events": [
+      "NCT06918743",
+      "NCT07102888",
+      "NCT07158151"
+    ]
+  },
+  {
+    "molecule_id": "mol_27d08e31bd652819",
+    "display_name": "Andecaliximab",
+    "aliases": [
+      "andecaliximab"
+    ],
+    "therapeutic_area": "musculoskeletal",
+    "modality": "biologic",
+    "max_phase": "2/3",
+    "n_events": 2,
+    "n_trials_by_country": {
+      "United States": 2
+    },
+    "sponsors": [
+      "Ashibio Inc"
+    ],
+    "sponsor_classes": [
+      "INDUSTRY"
+    ],
+    "conditions": [
+      "Fibrodysplasia Ossificans Progressiva",
+      "Heterotopic Ossification (HO)"
+    ],
+    "first_event_date": "2026-11-05",
+    "last_event_date": "2026-11-05",
+    "statuses": {
+      "ACTIVE_NOT_RECRUITING": 2
+    },
+    "delta": {
+      "kind": "new_molecule",
+      "vs": "2025-06-30"
+    },
+    "score": 77.1,
+    "score_breakdown": {
+      "components": {
+        "clinical_maturity": {
+          "value": 0.89,
+          "rationale": "Максимальная фаза 2/3, исследований: 2",
+          "evidence": [
+            "NCT06508021",
+            "NCT07024407"
+          ]
+        },
+        "evidence_quality": {
+          "value": 0.7,
+          "rationale": "рандомизация, ослепление",
+          "evidence": [
+            "NCT06508021"
+          ]
+        },
+        "differentiation": {
+          "value": 0.458,
+          "rationale": "Плотность на фазе 2/3 в направлении: 20; биомаркеры: не указаны; модальность: biologic",
+          "evidence": []
+        },
+        "competition_gap": {
+          "value": 1.0,
+          "rationale": "Молекул на той же нозологии: 1",
+          "evidence": []
+        },
+        "ru_access_gap": {
+          "value": 0.7,
+          "rationale": "Зарегистрированных альтернатив: 2 (Ограниченный выбор); источник: Учебные допущения кейса «Изварино Фарма» (все значения условные), статус: illustrative",
+          "evidence": []
+        },
+        "manufacturability": {
+          "value": 0.65,
+          "rationale": "Требуется биофарма-площадка и аналитическое сопровождение",
+          "evidence": []
+        }
+      },
+      "weights_applied": {
+        "clinical_maturity": 0.25,
+        "evidence_quality": 0.15,
+        "differentiation": 0.15,
+        "competition_gap": 0.15,
+        "ru_access_gap": 0.2,
+        "manufacturability": 0.1
+      },
+      "penalty": {
+        "factor": 1.0,
+        "reason": ""
+      },
+      "delta_boost": {
+        "points": 2.0,
+        "reason": "новая молекула в срезе"
+      },
+      "formula": "score = min(100, 100 * Σ(w_i * v_i) / Σ(w_i) * penalty + boost)"
+    },
+    "data_gaps": [],
+    "events": [
+      "NCT06508021",
+      "NCT07024407"
+    ]
+  },
+  {
+    "molecule_id": "mol_a109f1f8959dc7a8",
+    "display_name": "neflamapimod",
+    "aliases": [
+      "neflamapimod",
+      "vx-745"
+    ],
+    "therapeutic_area": "neurology",
+    "modality": "small_molecule",
+    "max_phase": "2",
+    "n_events": 3,
+    "n_trials_by_country": {
+      "France": 1,
+      "United Kingdom": 1,
+      "United States": 1,
+      "Australia": 1
+    },
+    "sponsors": [
+      "EIP Pharma Inc"
+    ],
+    "sponsor_classes": [
+      "INDUSTRY"
+    ],
+    "conditions": [
+      "Dementia With Lewy Bodies (DLB)",
+      "Nonfluent Variant Primary Progressive Aphasia (nfvPPA)",
+      "Moderate to Severe Acute Ischaemic Stroke",
+      "Ischaemic Stroke"
+    ],
+    "first_event_date": "2026-07-06",
+    "last_event_date": "2026-10-28",
+    "statuses": {
+      "COMPLETED": 2,
+      "ACTIVE_NOT_RECRUITING": 1
+    },
+    "delta": {
+      "kind": "new_molecule",
+      "vs": "2025-06-30"
+    },
+    "score": 76.5,
+    "score_breakdown": {
+      "components": {
+        "clinical_maturity": {
+          "value": 0.78,
+          "rationale": "Максимальная фаза 2, исследований: 3",
+          "evidence": [
+            "NCT06815965",
+            "NCT06987643",
+            "NCT07033481"
+          ]
+        },
+        "evidence_quality": {
+          "value": 0.7,
+          "rationale": "рандомизация, ослепление",
+          "evidence": [
+            "NCT06987643"
+          ]
+        },
+        "differentiation": {
+          "value": 0.436,
+          "rationale": "Плотность на фазе 2 в направлении: 196; биомаркеры: не указаны; модальность: small_molecule",
+          "evidence": []
+        },
+        "competition_gap": {
+          "value": 1.0,
+          "rationale": "Молекул на той же нозологии: 1",
+          "evidence": []
+        },
+        "ru_access_gap": {
+          "value": 0.7,
+          "rationale": "Зарегистрированных альтернатив: 3 (Дефицит отдельных классов); источник: Учебные допущения кейса «Изварино Фарма» (все значения условные), статус: illustrative",
+          "evidence": []
+        },
+        "manufacturability": {
+          "value": 0.9,
+          "rationale": "Химический синтез, зрелая производственная база",
+          "evidence": []
+        }
+      },
+      "weights_applied": {
+        "clinical_maturity": 0.25,
+        "evidence_quality": 0.15,
+        "differentiation": 0.15,
+        "competition_gap": 0.15,
+        "ru_access_gap": 0.2,
+        "manufacturability": 0.1
+      },
+      "penalty": {
+        "factor": 1.0,
+        "reason": ""
+      },
+      "delta_boost": {
+        "points": 2.0,
+        "reason": "новая молекула в срезе"
+      },
+      "formula": "score = min(100, 100 * Σ(w_i * v_i) / Σ(w_i) * penalty + boost)"
+    },
+    "data_gaps": [],
+    "events": [
+      "NCT06815965",
+      "NCT06987643",
+      "NCT07033481"
+    ]
+  },
+  {
+    "molecule_id": "mol_b67bbcaafb06acf5",
+    "display_name": "CID-103",
+    "aliases": [
+      "cid-103"
+    ],
+    "therapeutic_area": "hematology",
+    "modality": "small_molecule",
+    "max_phase": "2",
+    "n_events": 3,
+    "n_trials_by_country": {
+      "China": 3
+    },
+    "sponsors": [
+      "CASI pharmaceuticals, Inc."
+    ],
+    "sponsor_classes": [
+      "INDUSTRY"
+    ],
+    "conditions": [
+      "Chronic Immune Thrombocytopenia",
+      "Antibody Mediated Rejection"
+    ],
+    "first_event_date": "2025-06-12",
+    "last_event_date": "2026-11-18",
+    "statuses": {
+      "RECRUITING": 2,
+      "NOT_YET_RECRUITING": 1
+    },
+    "delta": {
+      "phase_up": {
+        "from": "1/2",
+        "to": "2"
+      },
+      "new_trials": 2,
+      "changed": true
+    },
+    "score": 74.7,
+    "score_breakdown": {
+      "components": {
+        "clinical_maturity": {
+          "value": 0.78,
+          "rationale": "Максимальная фаза 2, исследований: 3",
+          "evidence": [
+            "NCT07017725",
+            "NCT07641426",
+            "NCT07946549"
+          ]
+        },
+        "evidence_quality": {
+          "value": 0.5,
+          "rationale": "рандомизация",
+          "evidence": [
+            "NCT07946549"
+          ]
+        },
+        "differentiation": {
+          "value": 0.454,
+          "rationale": "Плотность на фазе 2 в направлении: 48; биомаркеры: не указаны; модальность: small_molecule",
+          "evidence": []
+        },
+        "competition_gap": {
+          "value": 0.591,
+          "rationale": "Молекул на той же нозологии: 2",
+          "evidence": []
+        },
+        "ru_access_gap": {
+          "value": 0.7,
+          "rationale": "Зарегистрированных альтернатив: 2 (Дефицит в орфанных нозологиях); источник: Учебные допущения кейса «Изварино Фарма» (все значения условные), статус: illustrative",
+          "evidence": []
+        },
+        "manufacturability": {
+          "value": 0.9,
+          "rationale": "Химический синтез, зрелая производственная база",
+          "evidence": []
+        }
+      },
+      "weights_applied": {
+        "clinical_maturity": 0.25,
+        "evidence_quality": 0.15,
+        "differentiation": 0.15,
+        "competition_gap": 0.15,
+        "ru_access_gap": 0.2,
+        "manufacturability": 0.1
+      },
+      "penalty": {
+        "factor": 1.0,
+        "reason": ""
+      },
+      "delta_boost": {
+        "points": 9.0,
+        "reason": "рост фазы, новых исследований: 2"
+      },
+      "formula": "score = min(100, 100 * Σ(w_i * v_i) / Σ(w_i) * penalty + boost)"
+    },
+    "data_gaps": [],
+    "events": [
+      "NCT07017725",
+      "NCT07641426",
+      "NCT07946549"
+    ]
+  }
+]
